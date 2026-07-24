@@ -1,1 +1,3 @@
-Welcome to the LumiaStory wiki!
+# 루미아 스토리 위키
+
+* 해당 위키를 통해 루미아 스토리 개발 일지와 진행도 표시.
